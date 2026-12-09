@@ -2,11 +2,9 @@
 
 An educational video series exploring AI concepts, practical learning, and the journey from foundational ideas toward real AI systems.
 
-**Episode 7 (October 31, 2026):** [Apple's NEW Siri AI Is Here… Could It Replace ChatGPT?](https://www.youtube.com/watch?v=ftpILoSfH3M)
+**Latest episode (December 8, 2026):** [Can AI Help Me Make Glowing Flowers For My Dream RPG?](https://www.youtube.com/watch?v=qVZXeyz3b5U) — Episode 16 / AI Game Dev From Zero #4.
 
-**Episode 8:** Creator's November 5 YouTube Studio latest-video report identifies **“Why AI Can Follow Your Instructions—and Still Miss the Point?”** as live; exact watch URL and platform publish date not yet captured in this repository.
-
-**Episode 6 (October 28, 2026):** https://www.youtube.com/watch?v=hRy3sUe6bH4
+Episodes 1–16 are published according to the creator's master episode record. [Watch the channel](https://www.youtube.com/@AIFromZeroWithEnder).
 
 This repository is the GitHub home for the channel. It collects source links, educational follow-ups, corrections, and dated channel analytics. This is distinct from engineering release evidence.
 
@@ -21,7 +19,17 @@ This repository is the GitHub home for the channel. It collects source links, ed
 | 5 | Why AI Can Get the Facts Right—and Still Give the Wrong Answer! — title from creator's October 25 Studio snapshot; watch link pending | [Episode register](episodes/README.md) |
 | 6 | [Watch](https://www.youtube.com/watch?v=hRy3sUe6bH4) — The Secret Language of AI Prompts? Let's Experiment with a Game Changer; creator's Studio snapshot, published October 28, 2026 | [Episode register](episodes/README.md) |
 | 7 | [Watch](https://www.youtube.com/watch?v=ftpILoSfH3M) — creator-confirmed published October 31, 2026; title: Apple's NEW Siri AI Is Here… Could It Replace ChatGPT? | [Episode register](episodes/README.md) |
-| 8 | Creator-reported published as of November 5, 2026 — Why AI Can Follow Your Instructions—and Still Miss the Point?; watch URL pending verification | [Episode register](episodes/README.md) |
+| 8 | [Why AI Can Follow Your Instructions—and Still Miss the Point?](https://www.youtube.com/watch?v=L_IkNezgA_Y) — published November 3 per later channel record | [Episode register](episodes/README.md) |
+| 9 | Stop Asking AI for Generic Summaries! Try These 3 Sneaky Prompting Tricks — published; 2026-11-10 | [Episode register](episodes/README.md) |
+| 10 | Exact public title pending — published; date unverified | [Episode register](episodes/README.md) |
+| 11 | [I'm Building My Dream Game With AI — And Learning as I Go](https://www.youtube.com/watch?v=l-qg8q2FFH4) — published; 2026-12-01 | [Episode register](episodes/README.md) |
+| 12 | [One AI, Many Perspectives: Use AI To Build Your Own Expert Agent Team](https://www.youtube.com/watch?v=DveA_VEK6No) — published; 2026-12-02 | [Episode register](episodes/README.md) |
+| 13 | [I'm Building My Dream RPG With AI on a 16GB Laptop!](https://www.youtube.com/watch?v=g_Ljp75BiJo) — published; 2026-12-03 | [Episode register](episodes/README.md) |
+| 14 | [Is Prompt Engineering Dead? I Put It to the Test.](https://www.youtube.com/watch?v=KbOQOR6AFQE) — published; 2026-12-04 | [Episode register](episodes/README.md) |
+| 15 | [Can AI Help Me Build a Forest That My Laptop Can Actually Run?](https://www.youtube.com/watch?v=pVFP9ukOm3I) — published; 2026-12-07 | [Episode register](episodes/README.md) |
+| 16 | [Can AI Help Me Make Glowing Flowers For My Dream RPG?](https://www.youtube.com/watch?v=qVZXeyz3b5U) — published; 2026-12-08 | [Episode register](episodes/README.md) |
+
+**December 8 update:** The episode register includes all 16 published episodes, with missing EP09–10 metadata explicitly marked. The previous November notes below preserve historical evidence, not current link availability.
 
 Episode 1–6 titles now reflect creator-supplied YouTube Studio snapshots from October 25–28, 2026. The EP1–5 watch URLs and their current platform metadata remain unverified; historical titles are not guaranteed unchanged. The EP7 publication, title and URL are reported by the creator's Notion master episode record (2026-10-31); no independent YouTube API verification was performed in this documentation update. EP8 (Semantic Binding) was previously planned in the Notion production log, but a later creator-supplied YouTube Studio performance snapshot on November 5 reports the video live. The exact public watch URL and publication timestamp remain unverified here; do not infer either. Planned companion material belongs under `examples/` and `graphics/` when supplied and cleared for redistribution.
 
