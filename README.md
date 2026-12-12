@@ -2,9 +2,9 @@
 
 An educational video series exploring AI concepts, practical learning, and the journey from foundational ideas toward real AI systems.
 
-**Latest episode (December 8, 2026):** [Can AI Help Me Make Glowing Flowers For My Dream RPG?](https://www.youtube.com/watch?v=qVZXeyz3b5U) — Episode 16 / AI Game Dev From Zero #4.
+**Latest episode (December 10, 2026, creator-confirmed):** Building My RPG With AI: My 16GB Laptop Had Other Ideas — Episode 18. Exact public watch URL pending verification.
 
-Episodes 1–16 are published according to the creator's master episode record. [Watch the channel](https://www.youtube.com/@AIFromZeroWithEnder).
+Episodes 1–18 are published according to the creator's master episode record. [Watch the channel](https://www.youtube.com/@AIFromZeroWithEnder).
 
 This repository is the GitHub home for the channel. It collects source links, educational follow-ups, corrections, and dated channel analytics. This is distinct from engineering release evidence.
 
@@ -28,6 +28,11 @@ This repository is the GitHub home for the channel. It collects source links, ed
 | 14 | [Is Prompt Engineering Dead? I Put It to the Test.](https://www.youtube.com/watch?v=KbOQOR6AFQE) — published; 2026-12-04 | [Episode register](episodes/README.md) |
 | 15 | [Can AI Help Me Build a Forest That My Laptop Can Actually Run?](https://www.youtube.com/watch?v=pVFP9ukOm3I) — published; 2026-12-07 | [Episode register](episodes/README.md) |
 | 16 | [Can AI Help Me Make Glowing Flowers For My Dream RPG?](https://www.youtube.com/watch?v=qVZXeyz3b5U) — published; 2026-12-08 | [Episode register](episodes/README.md) |
+
+| 17 | I'm Building My Dream RPG Town With AI! — creator-confirmed published December 9; watch URL pending | [Episode register](episodes/README.md) |
+| 18 | Building My RPG With AI: My 16GB Laptop Had Other Ideas — creator-confirmed published December 10; watch URL pending | [Episode register](episodes/README.md) |
+
+**December 12 update:** The creator's master episode record confirms EP17 and EP18 published on December 9 and 10 respectively. Their exact video IDs and timestamps remain unverified. EP16 was corrected and reuploaded December 8; the previously recorded watch URL is historical pending confirmation of the replacement ID. No independent platform metadata verification is asserted.
 
 **December 8 update:** The episode register includes all 16 published episodes, with missing EP09–10 metadata explicitly marked. The previous November notes below preserve historical evidence, not current link availability.
 
