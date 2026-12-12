@@ -28,7 +28,6 @@ This repository is the GitHub home for the channel. It collects source links, ed
 | 14 | [Is Prompt Engineering Dead? I Put It to the Test.](https://www.youtube.com/watch?v=KbOQOR6AFQE) — published; 2026-12-04 | [Episode register](episodes/README.md) |
 | 15 | [Can AI Help Me Build a Forest That My Laptop Can Actually Run?](https://www.youtube.com/watch?v=pVFP9ukOm3I) — published; 2026-12-07 | [Episode register](episodes/README.md) |
 | 16 | [Can AI Help Me Make Glowing Flowers For My Dream RPG?](https://www.youtube.com/watch?v=qVZXeyz3b5U) — published; 2026-12-08 | [Episode register](episodes/README.md) |
-
 | 17 | I'm Building My Dream RPG Town With AI! — creator-confirmed published December 9; watch URL pending | [Episode register](episodes/README.md) |
 | 18 | Building My RPG With AI: My 16GB Laptop Had Other Ideas — creator-confirmed published December 10; watch URL pending | [Episode register](episodes/README.md) |
 
