@@ -2,9 +2,9 @@
 
 An educational video series exploring AI concepts, practical learning, and the journey from foundational ideas toward real AI systems.
 
-**Latest episode (December 10, 2026, creator-confirmed):** Building My RPG With AI: My 16GB Laptop Had Other Ideas — Episode 18. Exact public watch URL pending verification.
+**Latest episode (December 11, 2026, creator-confirmed):** Can I Create My Own Art Style for My Dream RPG With AI? — Episode 19. Exact public watch URL pending verification.
 
-Episodes 1–18 are published according to the creator's master episode record. [Watch the channel](https://www.youtube.com/@AIFromZeroWithEnder).
+Episodes 1–19 are published according to the creator's master episode record. [Watch the channel](https://www.youtube.com/@AIFromZeroWithEnder).
 
 This repository is the GitHub home for the channel. It collects source links, educational follow-ups, corrections, and dated channel analytics. This is distinct from engineering release evidence.
 
@@ -30,6 +30,7 @@ This repository is the GitHub home for the channel. It collects source links, ed
 | 16 | [Can AI Help Me Make Glowing Flowers For My Dream RPG?](https://www.youtube.com/watch?v=qVZXeyz3b5U) — published; 2026-12-08 | [Episode register](episodes/README.md) |
 | 17 | I'm Building My Dream RPG Town With AI! — creator-confirmed published December 9; watch URL pending | [Episode register](episodes/README.md) |
 | 18 | Building My RPG With AI: My 16GB Laptop Had Other Ideas — creator-confirmed published December 10; watch URL pending | [Episode register](episodes/README.md) |
+| 19 | Can I Create My Own Art Style for My Dream RPG With AI? — creator-confirmed published December 11; watch URL pending | [Episode 19 notes](episodes/EP19.md) |
 
 **December 12 update:** The creator's master episode record confirms EP17 and EP18 published on December 9 and 10 respectively. Their exact video IDs and timestamps remain unverified. EP16 was corrected and reuploaded December 8; the previously recorded watch URL is historical pending confirmation of the replacement ID. No independent platform metadata verification is asserted.
 
