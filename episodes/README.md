@@ -19,6 +19,11 @@
 | 15 | Published (2026-12-07) | https://www.youtube.com/watch?v=pVFP9ukOm3I | Can AI Help Me Build a Forest That My Laptop Can Actually Run? | Game Dev #3 |
 | 16 | Published (2026-12-08) | https://www.youtube.com/watch?v=qVZXeyz3b5U | Can AI Help Me Make Glowing Flowers For My Dream RPG? | Game Dev #4 |
 
+| 17 | Creator-confirmed published 2026-12-09 | Pending verification | I'm Building My Dream RPG Town With AI! | Master episode record; exact public ID and timestamp unverified |
+| 18 | Creator-confirmed published 2026-12-10 | Pending verification | Building My RPG With AI: My 16GB Laptop Had Other Ideas | Master episode record; exact public ID and timestamp unverified |
+
+**December 12, 2026 reconciliation:** Creator master episode record confirms EP01–18 released in sequence. EP16 was corrected and reuploaded December 8; its earlier recorded video URL remains historical pending replacement ID verification. No independent platform metadata check performed.
+
 **December 8, 2026 reconciliation:** The creator's master episode record confirms EP01–16 published. EP08's later recorded watch URL supersedes the earlier unknown. EP11–16 links and titles reflect creator/connected-platform publication receipts; EP09–10 missing metadata is explicitly retained. EP16 was published at 18:47:15 EST (23:47:15 UTC), duration 6:59. No independent platform fetch was performed in this GitHub update. Older source notes below are historical.
 
 Source: creator's Notion master episode log, AI From Zero — Master Episode Ideas & Planned Order (2026-10-31 EP7 publication), https://app.notion.com/p/3fef5bad238b81faae73de6926dbed92 . The title and status are creator-confirmed; this registry does not independently attest to YouTube API availability or exact platform publication timestamp. EP8 was originally planned, but a later November 5, 2026 creator-supplied Studio snapshot reports it live. The exact public video URL and platform timestamp require separate verification. Historical production-log language remains event-time evidence.
