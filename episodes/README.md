@@ -18,7 +18,6 @@
 | 14 | Published (2026-12-04) | https://www.youtube.com/watch?v=KbOQOR6AFQE | Is Prompt Engineering Dead? I Put It to the Test. | Main series |
 | 15 | Published (2026-12-07) | https://www.youtube.com/watch?v=pVFP9ukOm3I | Can AI Help Me Build a Forest That My Laptop Can Actually Run? | Game Dev #3 |
 | 16 | Published (2026-12-08) | https://www.youtube.com/watch?v=qVZXeyz3b5U | Can AI Help Me Make Glowing Flowers For My Dream RPG? | Game Dev #4 |
-
 | 17 | Creator-confirmed published 2026-12-09 | Pending verification | I'm Building My Dream RPG Town With AI! | Master episode record; exact public ID and timestamp unverified |
 | 18 | Creator-confirmed published 2026-12-10 | Pending verification | Building My RPG With AI: My 16GB Laptop Had Other Ideas | Master episode record; exact public ID and timestamp unverified |
 
